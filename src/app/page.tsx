@@ -1,3 +1,11 @@
+import QuizContainer from "@/components/quiz/QuizContainer";
+
 export default function Home() {
-  return <></>;
+  return (
+    <main className="flex flex-col items-center justify-center min-h-screen p-4 md:p-8">
+      <div className="w-full max-w-4xl">
+        <QuizContainer />
+      </div>
+    </main>
+  );
 }
